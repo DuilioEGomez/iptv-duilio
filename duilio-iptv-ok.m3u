@@ -1,0 +1,106 @@
+#EXTM3U
+#EXTINF:7200,BBC News (1080p)
+#EXTVLCOPT:network-caching=1000
+https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_mse_v0_hevc.mpd
+#EXTINF:120,NBC News NOW (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d1bl6tskrpq9ze.cloudfront.net/hls/master.m3u8?ads.xumo_channelId=99984003
+#EXTINF:60,ABC News
+#EXTVLCOPT:network-caching=1000
+https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
+#EXTINF:120,ABC News Live 1 (720p)
+#EXTVLCOPT:network-caching=1000
+https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master_4000.m3u8
+#EXTINF:25,CBS News 24/7 (720p)
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-6350fdd266e9ea0007bedec5.m3u8
+#EXTINF:58,CBS News Baltimore (720p)
+#EXTVLCOPT:network-caching=1000
+https://lineup.cbsivideo.com/playout/8877a7d5-b094-4ac8-bc72-75a5fed68e5b/index.m3u8
+#EXTINF:57,CBS News Bay Area (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-sf.cbsnstream.cbsnews.com/out/v1/dac63c1abb3f4a2dac9f508f44bb072a/master.m3u8
+#EXTINF:57,CBS News Boston (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-bos.cbsnstream.cbsnews.com/out/v1/589d66ec6eb8434c96c28de0370d1326/master.m3u8
+#EXTINF:57,CBS News Chicago (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-chi.cbsnstream.cbsnews.com/out/v1/b2fc0d5715d54908adf07f97d2616646/master.m3u8
+#EXTINF:57,CBS News Los Angeles (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-la.cbsnstream.cbsnews.com/out/v1/57b6c4534a164accb6b1872b501e0028/master.m3u8
+#EXTINF:60,CBS News Miami (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-mia.cbsnstream.cbsnews.com/out/v1/ac174b7938264d24ae27e56f6584bca0/master.m3u8
+#EXTINF:60,CBS News Minnesota (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-min.cbsnstream.cbsnews.com/out/v1/76518f06941246ba810c8d175600bf74/master.m3u8
+#EXTINF:60,CBS News New York (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-ny.cbsnstream.cbsnews.com/out/v1/ec3897d58a9b45129a77d67aa247d136/master.m3u8
+#EXTINF:60,CBS News Philadelphia (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-phi.cbsnstream.cbsnews.com/out/v1/5c9ad3e215984b0e9ad845b335216b72/master.m3u8
+#EXTINF:60,CBS News Pittsburgh (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-pit.cbsnstream.cbsnews.com/out/v1/6966dabf8150405ab26f854e3cd6a2b8/master.m3u8
+#EXTINF:60,CBS News Sacramento (720p)
+#EXTVLCOPT:network-caching=1000
+https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
+#EXTINF:57,CBS News Texas (720p)
+#EXTVLCOPT:network-caching=1000
+https://cbsn-dal.cbsnstream.cbsnews.com/out/v1/ffa98bbf7d2b4c038c229bd4d9122708/master.m3u8
+#EXTINF:25,CBS News Texas
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5eceb0d4065c240007688ec6.m3u8
+#EXTINF:114,NBC Sports NOW (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
+#EXTINF:100,ABC WWAY 3
+#EXTVLCOPT:network-caching=1000
+https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8
+#EXTINF:15,CityNews Calgary (720p)
+#EXTVLCOPT:network-caching=1000
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/master.m3u8
+#EXTINF:15,CityNews Edmonton
+#EXTVLCOPT:network-caching=1000
+https://citynewsregional.akamaized.net/hls/live/1024053/Regional_Live_8/Video-2Mbps.m3u8
+#EXTINF:15,CityNews Toronto (720p)
+#EXTVLCOPT:network-caching=1000
+https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/master.m3u8
+#EXTINF:15,CityNews Vancouver (720p)
+#EXTVLCOPT:network-caching=1000
+https://citynewsregional.akamaized.net/hls/live/1024054/Regional_Live_9/master.m3u8
+#EXTINF:60,FOX Sports (1080p)
+#EXTVLCOPT:network-caching=1000
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
+#EXTINF:24,FOX Sports
+#EXTVLCOPT:network-caching=1000
+https://jmp2.uk/plu-5a74b8e1e22a61737979c6bf.m3u8
+#EXTINF:60,FOX 2 Detroit MI (WJBK) (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/5689247c-331e-4444-92e1-f7cc21377360/index.m3u8
+#EXTINF:60,FOX 2 San Francisco CA (KTVU) (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/8d9284ec-c451-4e51-a1d4-d16e5c8972af/index.m3u8
+#EXTINF:60,FOX 11 Green Bay WI (WLUK) (1080p)
+#EXTVLCOPT:network-caching=1000
+https://linear-702.frequency.stream/dist/stirr/702/hls/master/playlist.m3u8
+#EXTINF:60,FOX 13 Seattle WA (KCPQ) (720p)
+#EXTVLCOPT:network-caching=1000
+https://aegis-cloudfront-1.tubi.video/cc394198-7bde-43e8-b186-875bc0eb3037/index.m3u8
+#EXTINF:29,FOX 23 Cape Girardeau MO (KBSI-DT1) (720p) [Not 24/7]
+#EXTVLCOPT:network-caching=1000
+https://live.field59.com/kbsi/kbsi1/playlist.m3u8
+#EXTINF:0,Fox 25 Boston (WFXT-TV) [Geo-blocked]
+#EXTVLCOPT:network-caching=1000
+https://pubads.g.doubleclick.net/ssai/event/1kItNgwtQUe54NjjBiiTGg/master.m3u8
+#EXTINF:60,FOX 25 Oklahoma City OK (KOKH) (1080p)
+#EXTVLCOPT:network-caching=1000
+https://linear-705.frequency.stream/dist/stirr/705/hls/master/playlist.m3u8
+#EXTINF:60,FOX 26 Visalia CA (KMPH) (1080p)
+#EXTVLCOPT:network-caching=1000
+https://linear-711.frequency.stream/dist/stirr/711/hls/master/playlist.m3u8
+#EXTINF:54,FOX 45 Baltimore MD (WBFF) (1080p)
+#EXTVLCOPT:network-caching=1000
+https://linear-688.frequency.stream/dist/stirr/688/hls/master/playlist.m3u8
